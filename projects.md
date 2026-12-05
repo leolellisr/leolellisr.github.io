@@ -8,21 +8,46 @@ subtitle:
 
 
 ## 👨🏻‍🏫 FATEC-SP - Faculdade de Tecnologia de São Paulo - Jundiai and Itatiba / Brazil (2026-Now)
+## Professor of Natural Language Processing (NLP)
+**Fatec Jundiaí and Fatec Itatiba**
 
-Professor of Natural Language Processing, focused on empowering students at the forefront of Artificial Intelligence and the Generative AI paradigm.
+Teaching Natural Language Processing with an emphasis on the theoretical foundations and practical applications of Artificial Intelligence, Deep Learning, and Generative AI. The course combines scientific literature, hands-on implementation, and project-based learning to develop students' technical proficiency, critical thinking, and ability to evaluate AI systems.
 
-Main Responsibilities and Taught Content:
-* Fundamentals of Deep Learning: Teaching basic architectures (MLP and Backpropagation) applied to text and the evolution from classical computer vision to neural models.
+**Main Responsibilities and Topics Covered:**
+- **Deep Learning Fundamentals:** Neural networks, multilayer perceptrons (MLPs), backpropagation, and their applications to text processing.
+- **Text Representation:** Bag-of-Words, TF-IDF, tokenization, Byte-Pair Encoding (BPE), and word embeddings.
+- **Transformer Architectures:** Attention mechanisms and modern language models, including BERT, BERTimbau, T5, and GPT-based architectures.
+- **Generative AI and Prompt Engineering:** Zero-shot and few-shot prompting, Chain-of-Thought (CoT), and techniques for interacting with large language models.
+- **Retrieval-Augmented Generation and AI Agents:** Development of RAG pipelines, integration of external knowledge sources, and fundamentals of tool-using AI agents.
+- **Practical Implementation:** Model training, fine-tuning, and evaluation using PyTorch, Hugging Face, and Google Colab.
+- **Scientific and Technical Skills:** Critical reading of scientific papers, peer review, reproducible experimentation, and technical communication.
 
-* Text Representations and Tokenization: Implementation of modern techniques such as Byte-Pair Encoding (BPE) and dense Word Embeddings, as well as statistical baselines such as TF-IDF and Bag-of-Words for search systems.
+## Professor of Integrative Project IV
+**Fatec Jundiaí | Data Science Program**
 
-* Transformer Architectures: Exploration of the attention mechanism and state-of-the-art models, including Encoder-only (BERT/BERTimbau) and Decoder-only/Encoder-Decoder (T5 and GPT family).
+Teaching and mentoring multidisciplinary projects that integrate the knowledge and technical skills acquired throughout the Data Science program. The course emphasizes the development of end-to-end solutions to real-world problems, combining research, computational implementation, experimentation, and scientific communication.
 
-* Prompt Engineering: Instruction in advanced inference techniques, such as Zero-shot, Few-shot, and Chain-of-Thought (CoT), aimed at contextual learning and multi-step reasoning.
+**Main Responsibilities and Topics Covered:**
+- **Problem Definition and Project Planning:** Identification of research problems, requirements analysis, project scoping, and development planning.
+- **Solution Design and Implementation:** Selection of methodologies, computational tools, and technologies for developing data-driven solutions.
+- **Project-Based Learning:** Supervision of multidisciplinary teams throughout the complete project lifecycle.
+- **Experimentation and Validation:** Evaluation of implemented solutions, analysis of results, and assessment of technical and methodological decisions.
+- **Academic Mentorship:** Continuous monitoring of project progress, methodological guidance, and support for students' research development.
+- **Technical Documentation and Communication:** Preparation of scientific reports, project documentation, and presentations of results.
 
-* RAG Systems and Agents: Development of Retrieval-Augmented Generation (RAG) pipelines for knowledge anchoring and hallucination reduction in LLMs, as well as an introduction to the use of autonomous agents and external tools.
+## Professor of Data Mining
+**Fatec Itatiba | Multiplatform Software Development Program**
 
-* Infrastructure and Tools: Conducting hands-on labs using PyTorch (Datasets/DataLoaders), Hugging Face, and Google Colab for training and fine-tuning large-scale models.
+Teaching Data Mining with an emphasis on knowledge discovery, statistical analysis, and Machine Learning techniques applied to real-world datasets. The course combines theoretical foundations with practical activities to develop students' ability to extract meaningful patterns, evaluate predictive models, and support data-driven decision-making.
+
+**Main Responsibilities and Topics Covered:**
+- **Knowledge Discovery in Databases (KDD):** Data selection, preprocessing, transformation, mining, and interpretation of results.
+- **Data Preparation and Feature Engineering:** Data cleaning, missing-value treatment, feature selection, transformation, and dimensionality reduction.
+- **Exploratory Data Analysis:** Descriptive statistics, data visualization, and identification of patterns and relationships.
+- **Supervised Learning:** Classification and regression algorithms, model training, and performance evaluation.
+- **Unsupervised Learning:** Clustering techniques, pattern discovery, and exploratory analysis of unlabeled datasets.
+- **Model Evaluation and Interpretation:** Selection of evaluation metrics, validation strategies, model comparison, and critical interpretation of results.
+- **Practical Implementation:** Development of data mining workflows using computational tools and real-world datasets.
 
 ## 🕵🏻 FUNCAMP - Fundação de Desenvolvimento da Unicamp - Campinas/Brazil (2021-Now)
 
